@@ -6,10 +6,14 @@ import { Toaster } from "@/components/ui/toaster";
 import { ViewTransitions } from "next-view-transitions";
 import { ThemeProvider } from "next-themes";
 export const metadata: Metadata = {
+  metadataBase: new URL("https://namesage.hellokaton.me"),
   title:
     "NameSage - AI-Powered Chinese Name Generator | Cultural Name Translation",
   description:
     "Transform your identity with a meaningful Chinese name. Our AI-powered tool creates culturally appropriate names with detailed character meanings, pronunciation guides, and personal story integration. Perfect for students, professionals, and cultural enthusiasts.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({
